@@ -1,0 +1,25 @@
+# 计算化学知识库问答系统 - 依赖
+
+# 爬虫
+requests>=2.28.0
+beautifulsoup4>=4.11.0
+lxml>=4.9.0
+
+# 数据处理
+numpy>=1.21.0
+
+# 向量数据库
+faiss-cpu>=1.7.0
+
+# 嵌入模型
+sentence-transformers>=2.2.0
+
+# 定时任务
+apscheduler>=3.10.0
+
+# API框架
+fastapi>=0.100.0
+uvicorn>=0.23.0
+
+# 工具
+tqdm>=4.65.0

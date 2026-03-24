@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+venv/
+env/
+.venv/
+
+# Data
+data/raw/
+data/cleaned/
+data/chroma_db/
+*.json
+!crawl_status.json
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temp files
+*.tmp
+*.bak
+*.cache
+
+# OpenClaw (workspace-specific)
+.openclaw/
+memory/
+.clawhub/
+AGENTS.md
+BOOTSTRAP.md
+HEARTBEAT.md
+IDENTITY.md
+MEMORY.md
+SOUL.md
+SPEC.md
+TOOLS.md
+USER.md
+
+# Other workspace files (not this project)
+*.xlsx
+*.zip
+*.html
+jisu-*.html
+poster-*.html
+case-library.html
+index.html
+ppo-*.md
+V*.xlsx
+Ensemble*.xlsx

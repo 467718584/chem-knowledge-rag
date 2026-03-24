@@ -1,0 +1,13 @@
+# 计算化学知识库依赖
+# Chemical Knowledge Base Dependencies
+
+# 核心依赖
+sentence-transformers>=2.2.0
+faiss-cpu>=1.7.0
+numpy>=1.24.0
+
+# 工具
+tqdm>=4.65.0
+
+# 可选（GPU加速）
+# faiss-gpu>=1.7.0
